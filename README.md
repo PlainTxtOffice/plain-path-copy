@@ -1,4 +1,4 @@
-<!-- last_updated: 2026-11-25 -->
+<!-- last_updated: 2026-12-01 -->
 <!-- Authoring guidance: dev-docs/specs/README_SPEC.instructions.md -->
 <!-- rumdl-disable MD033 MD041 -->
 <p align="center">
@@ -10,6 +10,11 @@
 <p align="center">
   Adds Copy as path (/) to the Windows 11 File Explorer context menu, so you
   can copy file and folder paths with forward slashes.
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
+  <a href="#download"><img src="https://img.shields.io/badge/platform-Windows-555555" alt="Platform: Windows"></a>
 </p>
 
 <p align="center">
@@ -26,8 +31,8 @@ Windows' **Copy as path** copies `"H:\documents\work\notes.txt"`, but code,
 shells, configuration files, and many tools want `H:/documents/work/notes.txt`.
 Plain Path Copy adds a second command, **Copy as path (/)**, to the Windows 11
 context menu itself, so you never need **Show more options**, and leaves
-Windows' own command alone. It is a small Windows app for anyone who pastes
-paths into code or a terminal.
+Windows' own command alone. It is for anyone who pastes paths into code or a
+terminal.
 
 ## Features
 
