@@ -1,4 +1,4 @@
-<!-- last_updated: 2026-12-01 -->
+<!-- last_updated: 2026-12-02 -->
 <!-- Authoring guidance: dev-docs/specs/README_SPEC.instructions.md -->
 <!-- rumdl-disable MD033 MD041 -->
 <p align="center">
@@ -58,7 +58,7 @@ terminal.
 | Platform | Download | Notes |
 | --- | --- | --- |
 | Windows (installer) | [plain-path-copy-setup.exe](https://github.com/PlainTxtOffice/plain-path-copy/releases/latest/download/plain-path-copy-setup.exe) | Installs for your account without administrator rights and adds the command for you. |
-| Windows (portable) | [plain-path-copy-portable.zip](https://github.com/PlainTxtOffice/plain-path-copy/releases/latest/download/plain-path-copy-portable.zip) | Runs from any folder you choose. |
+| Windows (portable) | [plain-path-copy-portable.zip](https://github.com/PlainTxtOffice/plain-path-copy/releases/latest/download/plain-path-copy-portable.zip) | Runs from a folder you choose. Open it once and select **Add to Context Menu** for the command to show up in the Windows context menu. Moving the folder later removes the command until you add it again. |
 
 Both require Windows 11 on an x64 PC and are signed by Plain Text Office LLC.
 See the
